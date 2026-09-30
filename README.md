@@ -4,7 +4,7 @@
 > 
 > 專為 **Claude Code** 與 **Google Antigravity** 打造的高效能自訂技能集合。涵蓋內容創作、個人知識管理 (PKM)、Notion 自動化、品牌 PPTX 簡報生成與 HTML 互動投影片。每個技能皆配備完整的說明檔、版本歷史（CHANGELOG）與實戰踩坑紀錄（TROUBLESHOOTING），方便所有人一鍵安裝與二次開發！
 
-[![Total Skills: 19](https://img.shields.io/badge/Total_Skills-19-blue.svg)](#-技能分類與完整索引)
+[![Total Skills: 20](https://img.shields.io/badge/Total_Skills-20-blue.svg)](#-技能分類與完整索引)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Platform: Claude Code & Antigravity](https://img.shields.io/badge/Platform-Claude_Code_%7C_Antigravity-orange.svg)](#-安裝與使用方式)
 
@@ -63,6 +63,14 @@
 |---|---|---|:---:|
 | [**article-card-page**](05-html-slides/article-card-page/README.md) | 專欄新聞速讀網頁：手機優先 Swiper 6 頁速讀卡片 ＋ 典雅直式全文閱讀雙模式 | `專欄排版`、`文章轉網頁`、`新聞速讀排版`、`文章雙模式發布` | [📖 說明](05-html-slides/article-card-page/README.md) · [📝 變更](05-html-slides/article-card-page/CHANGELOG.md) · [🕳️ 踩坑](05-html-slides/article-card-page/TROUBLESHOOTING.md) |
 | [**html-slide-builder**](05-html-slides/html-slide-builder/README.md) | HTML 智慧互動簡報：適合 100 吋大投影 / 70 歲樂齡大字，含 Firebase 投票與滑桿對比 | `幫我做 HTML 簡報`、`做 Reveal.js 簡報`、`做成投影片` | [📖 說明](05-html-slides/html-slide-builder/README.md) · [📝 變更](05-html-slides/html-slide-builder/CHANGELOG.md) · [🕳️ 踩坑](05-html-slides/html-slide-builder/TROUBLESHOOTING.md) |
+
+---
+
+### 🎟️ 06 · 活動與報名系統 (Event & Registration Systems)
+
+| Skill 名稱 | 核心功能說明 | 觸發關鍵字 | 文件與紀錄 |
+|---|---|---|:---:|
+| [**event-registration-system**](06-event-systems/event-registration-system/README.md) | 活動線上報名與現場掃碼簽到系統：雙短網址、免登入 GAS 表單、雙重 Email 發信與後台試算表雙重連動 | `製作報名表單`、`製作報名連結`、`建立報名表`、`現場簽到系統` | [📖 說明](06-event-systems/event-registration-system/README.md) · [📝 變更](06-event-systems/event-registration-system/CHANGELOG.md) · [🕳️ 踩坑](06-event-systems/event-registration-system/TROUBLESHOOTING.md) |
 
 ---
 
