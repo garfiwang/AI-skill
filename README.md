@@ -82,13 +82,13 @@
 
 ```bash
 # 安裝特定單一技能（例如：專欄速讀網頁）
-claude skills add garfiwang/claude-skills --path 05-html-slides/article-card-page
+claude skills add garfiwang/AI-skill --path 05-html-slides/article-card-page
 
 # 安裝繁中去 AI 味技能
-claude skills add garfiwang/claude-skills --path 01-content-creation/speak-human-tw
+claude skills add garfiwang/AI-skill --path 01-content-creation/speak-human-tw
 
 # 安裝問大師品牌簡報技能
-claude skills add garfiwang/claude-skills --path 04-pptx/wendashi-pptx
+claude skills add garfiwang/AI-skill --path 04-pptx/wendashi-pptx
 ```
 
 ### 2. 在 Google Antigravity 中使用
@@ -96,7 +96,7 @@ claude skills add garfiwang/claude-skills --path 04-pptx/wendashi-pptx
 直接將本 repo Clone 至您的專案目錄或自訂技能路徑：
 
 ```bash
-git clone https://github.com/garfiwang/claude-skills.git ~/.gemini/skills/
+git clone https://github.com/garfiwang/AI-skill.git ~/.gemini/skills/
 ```
 
 或將各資料夾中的 `SKILL.md` 複製至專案 `.agents/skills/` 內即可即時載入。

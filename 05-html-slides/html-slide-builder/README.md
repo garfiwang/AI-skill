@@ -73,7 +73,7 @@
 在 **Claude Code** 終端機中執行以下命令即可安裝此技能：
 
 ```bash
-claude skills add garfiwang/claude-skills --path 05-html-slides/html-slide-builder
+claude skills add garfiwang/AI-skill --path 05-html-slides/html-slide-builder
 ```
 
 或直接複製 `SKILL.md` 到你的工作目錄下使用。

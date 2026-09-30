@@ -106,7 +106,7 @@
 在 Claude Code 中執行：
 
 ```bash
-claude skills add garfiwang/claude-skills --path 01-content-creation/speak-human-tw
+claude skills add garfiwang/AI-skill --path 01-content-creation/speak-human-tw
 ```
 
 或直接複製本資料夾到你的 skills 目錄。

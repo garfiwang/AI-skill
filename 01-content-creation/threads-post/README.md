@@ -67,7 +67,7 @@
 在 **Claude Code** 終端機中執行以下命令即可安裝此技能：
 
 ```bash
-claude skills add garfiwang/claude-skills --path 01-content-creation/threads-post
+claude skills add garfiwang/AI-skill --path 01-content-creation/threads-post
 ```
 
 或直接複製 `SKILL.md` 到你的工作目錄下使用。
