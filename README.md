@@ -4,7 +4,7 @@
 > 
 > 專為 **Claude Code** 與 **Google Antigravity** 打造的高效能自訂技能集合。涵蓋內容創作、個人知識管理 (PKM)、Notion 自動化、品牌 PPTX 簡報生成與 HTML 互動投影片。每個技能皆配備完整的說明檔、版本歷史（CHANGELOG）與實戰踩坑紀錄（TROUBLESHOOTING），方便所有人一鍵安裝與二次開發！
 
-[![Total Skills: 20](https://img.shields.io/badge/Total_Skills-20-blue.svg)](#-技能分類與完整索引)
+[![Total Skills: 21](https://img.shields.io/badge/Total_Skills-21-blue.svg)](#-技能分類與完整索引)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Platform: Claude Code & Antigravity](https://img.shields.io/badge/Platform-Claude_Code_%7C_Antigravity-orange.svg)](#-安裝與使用方式)
 
@@ -31,6 +31,7 @@
 |---|---|---|:---:|
 | [**morning-briefing**](02-productivity/morning-briefing/README.md) | 早晨日報系統：查詢 Gmail + Google Calendar + Notion 產出互動 HTML 日報 | `morning`、`/morning`、`早晨日報` | [📖 說明](02-productivity/morning-briefing/README.md) · [📝 變更](02-productivity/morning-briefing/CHANGELOG.md) · [🕳️ 踩坑](02-productivity/morning-briefing/TROUBLESHOOTING.md) |
 | [**obsidian-weekly-review**](02-productivity/obsidian-weekly-review/README.md) | Obsidian 每週知識重整：清空 Inbox、彙整 Daily Notes、清理孤兒筆記與產出週記 | `每週回顧`、`Obsidian 週回顧`、`整理筆記庫` | [📖 說明](02-productivity/obsidian-weekly-review/README.md) · [📝 變更](02-productivity/obsidian-weekly-review/CHANGELOG.md) · [🕳️ 踩坑](02-productivity/obsidian-weekly-review/TROUBLESHOOTING.md) |
+| [**rdq**](02-productivity/rdq/README.md) | 需求探索四象限法：動工前結構化訪談挖掘盲點與隱性需求，產出一頁需求規格卡 | `用 RDQ`、`跑 RDQ`、`幫我釐清需求`、`需求訪談` | [📖 說明](02-productivity/rdq/README.md) · [📝 變更](02-productivity/rdq/CHANGELOG.md) · [🕳️ 踩坑](02-productivity/rdq/TROUBLESHOOTING.md) |
 | [**sync-inspiration**](02-productivity/sync-inspiration/README.md) | 靈感盒同步至 Notion：掃描本地 Clippings 剪貼，智能標籤化並查重寫入 Notion | `同步靈感盒`、`sync 靈感盒`、`同步 clippings` | [📖 說明](02-productivity/sync-inspiration/README.md) · [📝 變更](02-productivity/sync-inspiration/CHANGELOG.md) · [🕳️ 踩坑](02-productivity/sync-inspiration/TROUBLESHOOTING.md) |
 | [**weekly-schedule-report**](02-productivity/weekly-schedule-report/README.md) | 每週優先任務報告：整合 Calendar 行程與 Notion 專案看板產出 HTML/Email 格式週報 | `每週報告`、`每週進度報告`、`weekly report` | [📖 說明](02-productivity/weekly-schedule-report/README.md) · [📝 變更](02-productivity/weekly-schedule-report/CHANGELOG.md) · [🕳️ 踩坑](02-productivity/weekly-schedule-report/TROUBLESHOOTING.md) |
 
