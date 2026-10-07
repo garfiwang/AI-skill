@@ -1,6 +1,6 @@
 # RDQ Method — 需求探索四象限法 (rdq)
 
-[![Version: v1.0.0](https://img.shields.io/badge/Version-v1.0.0-blue.svg)](./CHANGELOG.md)
+[![Version: v1.0.1](https://img.shields.io/badge/Version-v1.0.1-blue.svg)](./CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../../LICENSE)
 [![Category](https://img.shields.io/badge/Category-Productivity-Requirements-green.svg)](../../README.md)
 
@@ -68,7 +68,8 @@ AI 會產出一張條理分明的規格卡，將剛才確認的事、以及沒�
 在對話中輸入以下任一關鍵詞即可立即啟動此技能：
 
 * `用 RDQ` / `跑 RDQ` / `RDQ 訪談`
-* `幫我釐清需求` / `幫我探索需求`
+* `釐清需求` / `幫我釐清需求` / `需求分析`
+* `說說我不知道的` / `幫我探索需求`
 * `需求訪談` / `先訪談我再做`
 * `我還沒想清楚要什麼` / `先問我問題再開始`
 * `做需求規格`
@@ -140,6 +141,7 @@ claude skills add garfiwang/AI-skill --path 02-productivity/rdq
 
 | 版本 | 發布日期 | 更新內容說明 |
 |---|---|---|
+| **v1.0.1** | 2026-10-07 | 擴充直覺觸發詞：新增「釐清需求」、「說說我不知道的」、「需求分析」，加強口語引導支援 |
 | **v1.0.0** | 2026-10-07 | 初始正式發布：完整四象限動詞鎖定、雙模式互動預算、六領域題庫、規格卡狀態閘門、一般使用者白話指南與實戰踩坑紀錄 |
 
 詳細更新紀錄請見 [CHANGELOG.md](./CHANGELOG.md)。
