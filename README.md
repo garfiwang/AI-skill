@@ -29,7 +29,7 @@
 
 | Skill 名稱 | 核心功能說明 | 觸發關鍵字 | 文件與紀錄 |
 |---|---|---|:---:|
-| [**ambitious-brief**](02-productivity/ambitious-brief/README.md) | 任務升級說明書（三步升級法）：往上想一層、往下挖一層、往外借一招，將隨口指令升級為高規格 AI Brief | `提升任務：[你的任務]`、`提升任務`、`用三個方法幫我升級這個任務` | [📖 說明](02-productivity/ambitious-brief/README.md) · [📝 變更](02-productivity/ambitious-brief/CHANGELOG.md) · [🕳️ 踩坑](02-productivity/ambitious-brief/TROUBLESHOOTING.md) |
+| [**ambitious-brief**](02-productivity/ambitious-brief/README.md) | 任務升級說明書（三步升級法）：往上想一層、往下挖一層、往外借一招，將隨口指令升級為高規格 AI Brief | `提升任務：[你的任務]`、`優化任務：[你的任務]`、`強化任務：[你的任務]` | [📖 說明](02-productivity/ambitious-brief/README.md) · [📝 變更](02-productivity/ambitious-brief/CHANGELOG.md) · [🕳️ 踩坑](02-productivity/ambitious-brief/TROUBLESHOOTING.md) |
 | [**morning-briefing**](02-productivity/morning-briefing/README.md) | 早晨日報系統：查詢 Gmail + Google Calendar + Notion 產出互動 HTML 日報 | `morning`、`/morning`、`早晨日報` | [📖 說明](02-productivity/morning-briefing/README.md) · [📝 變更](02-productivity/morning-briefing/CHANGELOG.md) · [🕳️ 踩坑](02-productivity/morning-briefing/TROUBLESHOOTING.md) |
 | [**obsidian-weekly-review**](02-productivity/obsidian-weekly-review/README.md) | Obsidian 每週知識重整：清空 Inbox、彙整 Daily Notes、清理孤兒筆記與產出週記 | `每週回顧`、`Obsidian 週回顧`、`整理筆記庫` | [📖 說明](02-productivity/obsidian-weekly-review/README.md) · [📝 變更](02-productivity/obsidian-weekly-review/CHANGELOG.md) · [🕳️ 踩坑](02-productivity/obsidian-weekly-review/TROUBLESHOOTING.md) |
 | [**rdq**](02-productivity/rdq/README.md) | 需求探索四象限法：動工前結構化訪談挖掘盲點與隱性需求，產出一頁需求規格卡 | `用 RDQ`、`跑 RDQ`、`釐清需求`、`說說我不知道的`、`需求分析` | [📖 說明](02-productivity/rdq/README.md) · [📝 變更](02-productivity/rdq/CHANGELOG.md) · [🕳️ 踩坑](02-productivity/rdq/TROUBLESHOOTING.md) |
