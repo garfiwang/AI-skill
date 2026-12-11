@@ -4,7 +4,7 @@
 > 
 > 專為 **Claude Code** 與 **Google Antigravity** 打造的高效能自訂技能集合。涵蓋內容創作、個人知識管理 (PKM)、Notion 自動化、品牌 PPTX 簡報生成與 HTML 互動投影片。每個技能皆配備完整的說明檔、版本歷史（CHANGELOG）與實戰踩坑紀錄（TROUBLESHOOTING），方便所有人一鍵安裝與二次開發！
 
-[![Total Skills: 22](https://img.shields.io/badge/Total_Skills-22-blue.svg)](#-技能分類與完整索引)
+[![Total Skills: 23](https://img.shields.io/badge/Total_Skills-23-blue.svg)](#-技能分類與完整索引)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Platform: Claude Code & Antigravity](https://img.shields.io/badge/Platform-Claude_Code_%7C_Antigravity-orange.svg)](#-安裝與使用方式)
 
@@ -52,6 +52,7 @@
 
 | Skill 名稱 | 核心功能說明 | 觸發關鍵字 | 文件與紀錄 |
 |---|---|---|:---:|
+| [**foreclosure-pptx**](04-pptx/foreclosure-pptx/README.md) | 法拍屋專屬 PPT 色彩識別規範：Office 內建 12 色直選、金箔漸層、9 大實戰版型與一鍵換色 | `套用法拍屋色彩`、`法拍屋色彩規範`、`法拍屋簡報`、`物件說明書簡報` | [📖 說明](04-pptx/foreclosure-pptx/README.md) · [📝 變更](04-pptx/foreclosure-pptx/CHANGELOG.md) · [🕳️ 踩坑](04-pptx/foreclosure-pptx/TROUBLESHOOTING.md) |
 | [**make-bni-slide**](04-pptx/make-bni-slide/README.md) | 製作 BNI 主題簡報：支援 PPTX 與 Reveal.js 雙格式，BNI 官方紅黑金品牌規格 | `製作 BNI 簡報`、`做 BNI 簡報`、`BNI 簡報` | [📖 說明](04-pptx/make-bni-slide/README.md) · [📝 變更](04-pptx/make-bni-slide/CHANGELOG.md) · [🕳️ 踩坑](04-pptx/make-bni-slide/TROUBLESHOOTING.md) |
 | [**newspaper-pptx**](04-pptx/newspaper-pptx/README.md) | 新聞報紙排版單頁 PPTX：《經濟日報》風格、雙欄文字平衡、標題保護與重點框 | `新聞排版`、`簡報新聞版`、`幫我排版這篇新聞` | [📖 說明](04-pptx/newspaper-pptx/README.md) · [📝 變更](04-pptx/newspaper-pptx/CHANGELOG.md) · [🕳️ 踩坑](04-pptx/newspaper-pptx/TROUBLESHOOTING.md) |
 | [**pptx-legal-slide**](04-pptx/pptx-legal-slide/README.md) | 簡報法規版投影片：法條/判決引用專屬，深棕標題＋金黃強調＋米白底色 | `簡報法規版`、`做一張法規投影片`、`法規簡報` | [📖 說明](04-pptx/pptx-legal-slide/README.md) · [📝 變更](04-pptx/pptx-legal-slide/CHANGELOG.md) · [🕳️ 踩坑](04-pptx/pptx-legal-slide/TROUBLESHOOTING.md) |
