@@ -1,6 +1,6 @@
 # 法拍屋專屬 PPT 色彩識別規範與版型技能 (foreclosure-pptx)
 
-[![Version: v1.0.1](https://img.shields.io/badge/Version-v1.0.1-blue.svg)](./CHANGELOG.md)
+[![Version: v1.0.2](https://img.shields.io/badge/Version-v1.0.2-blue.svg)](./CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../../LICENSE)
 [![Category](https://img.shields.io/badge/Category-Presentation-Real_Estate-green.svg)](../../README.md)
 
@@ -42,7 +42,7 @@
 - **同欄延伸中性色**：次要說明灰 `#595959`（黑色, 文字 1, 較淺 35%）、純黑 VIP 底 `#000000`（黑色, 文字 1，僅限 VIP 徽章）
 
 ### 2. 支援雙模式作業
-- **模式 A（新建簡報）**：依據內容選擇 9 大經典版型（封面講者卡、物件評估算式、三欄觀念對照、十步驟 SOP 交替軸、物件說明書、VIP 專案價目表、16:9 新聞剪報、4:5 雙圖佐證、炭黑 Header 卡片網格），自動以 `Microsoft JhengHei` 生成 `.pptx`。
+- **模式 A（新建簡報）**：依據內容選擇 9 大經典版型（封面講者卡、物件評估算式、三欄觀念對照、十步驟 SOP 交替軸、物件說明書、VIP 專案價目表、16:9 新聞剪報、4:5 雙圖佐證、白底頁頭卡片網格），自動以 `Microsoft JhengHei` 生成 `.pptx`。
 - **模式 B（既有簡報換色）**：針對既有 `.pptx` 檔案執行無損色彩映射轉換，保留原圖表與版型結構並自動套用法拍屋色彩系統。
 
 ---
@@ -90,6 +90,7 @@ claude skills add garfiwang/AI-skill --path 04-pptx/foreclosure-pptx
 
 | 版本 | 發布日期 | 更新內容說明 |
 |---|---|---|
+| v1.0.2 | 2026-12-11 | 修正頁頭規範與換色對照表：嚴格維持「90% 純白高留白＋白底頁頭＋上下金箔漸層飾條」，禁止把一般頁頭塗成深炭黑 |
 | v1.0.1 | 2026-12-11 | 依官方色彩規範總覽參考圖嚴格校準：移除非 Office 調色盤自訂色、補齊 12 色白字／炭黑字對比鐵律與參考圖收錄 |
 | v1.0.0 | 2026-12-11 | 初始版本：建立 12 色 Office 直選規範、金箔漸層公式、9 大版型結構與跨風格色彩轉換表 |
 
